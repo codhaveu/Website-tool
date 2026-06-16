@@ -12,7 +12,7 @@ This is a simple online quiz tool that helps cricket fams to check their knowled
 
 You can use the quiz tool here:
 
-[demo here ===>>](https://cricketira.com/cricket-knowledge-test)
+[cricketira.com](https://cricketira.com/cricket-knowledge-test)
 
 ## Who Can Use It?
 
